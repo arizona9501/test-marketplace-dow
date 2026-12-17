@@ -1,0 +1,28 @@
+{
+  "name": "test-marketplace-dow",
+  "owner": {
+    "name": "dowoo"
+  },
+  "metadata": {
+    "description": "Claude Code 플러그인 마켓플레이스 테스트용 저장소",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "hello-world",
+      "source": "./plugins/hello-world",
+      "description": "인사 슬래시 커맨드와 스킬이 들어 있는 가장 단순한 예제 플러그인",
+      "version": "0.1.0",
+      "category": "example",
+      "keywords": ["example", "hello", "test"]
+    },
+    {
+      "name": "dev-helper",
+      "source": "./plugins/dev-helper",
+      "description": "코드 리뷰 서브에이전트와 TODO 수집 커맨드가 들어 있는 예제 플러그인",
+      "version": "0.1.0",
+      "category": "development",
+      "keywords": ["review", "todo", "agent"]
+    }
+  ]
+}

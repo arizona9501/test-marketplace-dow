@@ -1,0 +1,6 @@
+{
+  "name": "hello-world",
+  "description": "인사 슬래시 커맨드와 스킬이 들어 있는 가장 단순한 예제 플러그인",
+  "version": "0.1.0",
+  "author": { "name": "dowoo" }
+}

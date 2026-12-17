@@ -1,0 +1,6 @@
+{
+  "name": "dev-helper",
+  "description": "코드 리뷰 서브에이전트와 TODO 수집 커맨드가 들어 있는 예제 플러그인",
+  "version": "0.1.0",
+  "author": { "name": "dowoo" }
+}
